@@ -205,6 +205,51 @@ h2{font-size:clamp(1.65rem,4.4vw,2.5rem);margin-bottom:14px}
 </div></section>
 
 <style>
+.recv{background:#fff}
+.rgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;text-align:left}
+.rgrid img{border-radius:18px;box-shadow:0 24px 50px rgba(20,33,61,.18)}
+.rlist{list-style:none;margin-top:14px;display:grid;gap:10px}
+.rlist li{display:flex;gap:12px;align-items:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.rlist b{display:block;color:var(--navy);font-family:Fraunces,serif;font-size:1.02rem}
+.rlist span{color:var(--muted);font-size:.92rem}
+.rlist i{font-style:normal;font-size:1.4rem;flex:0 0 30px}
+.use{background:var(--paper)}
+.ugrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.ugrid figure{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);text-align:left}
+.ugrid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ugrid figcaption{padding:12px 14px;font-weight:800;color:var(--navy);font-size:.95rem}
+.ugrid figcaption small{display:block;font-weight:700;color:var(--muted);font-size:.84rem;margin-top:2px}
+.ugrid b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:var(--gold2);font-size:.8rem;margin-right:6px}
+@media(max-width:880px){.rgrid{grid-template-columns:1fr}.ugrid{grid-template-columns:1fr 1fr}}
+</style>
+<section class="recv" id="recibes"><div class="wrap rgrid">
+ <img class="rv" loading="lazy" width="680" height="510" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/0b9bdecc55052ab94438d1f056a0dda3-0.jpg&w=760&output=webp&q=78" alt="Todo el material de Fe con Razones impreso en casa">
+ <div class="rv">
+  <span class="kick">Lo que vas a recibir</span>
+  <h2>Todo esto llega a tu correo, listo para imprimir</h2>
+  <p style="color:var(--muted)">Son archivos digitales en alta calidad. Los descargas en el celular o la computadora e imprimes solo lo que necesitas, en hoja A4 o carta.</p>
+  <ul class="rlist">
+   <li><i>📚</i><div><b>52 lecciones de una página</b><span>4 unidades · 1 caso por semana · 10 minutos</span></div></li>
+   <li><i>🃏</i><div><b>50 Preguntas Difíciles</b><span>Cartas para recortar y conversar en familia</span></div></li>
+   <li><i>🕯️</i><div><b>Devocional en Familia</b><span>30 días de lecturas cortas</span></div></li>
+   <li><i>🔎</i><div><b>Diario del Pequeño Detective</b><span>Hojas para sus pistas, preguntas y oraciones</span></div></li>
+   <li><i>🏅</i><div><b>Guía para Padres + Certificados</b><span>Respuestas rápidas y un certificado por unidad</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="use"><div class="wrap center">
+ <span class="kick">Así de simple en casa</span>
+ <h2 class="rv">Del correo a la mesa de tu casa en minutos</h2>
+ <div class="ugrid">
+  <figure class="rv"><img loading="lazy" width="400" height="500" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/cfb91f45d31d657248ebbb5e0babb834-0.jpg&w=480&output=webp&q=78" alt="Imprimiendo una lección en casa"><figcaption><b>1</b>Imprimes la lección<small>En casa o en cualquier papelería</small></figcaption></figure>
+  <figure class="rv"><img loading="lazy" width="400" height="500" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/b3eede0463c0ae0fabfa4d5740bb6f11-0.jpg&w=480&output=webp&q=78" alt="Niño haciendo la actividad"><figcaption><b>2</b>Tu hijo investiga<small>Lee las pistas y hace su misión</small></figcaption></figure>
+  <figure class="rv"><img loading="lazy" width="400" height="500" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/52c39aa615f3cee4cc802526f646e738-0.jpg&w=480&output=webp&q=78" alt="Familia conversando sobre la lección"><figcaption><b>3</b>Conversan en familia<small>10 minutos que abren grandes charlas</small></figcaption></figure>
+  <figure class="rv"><img loading="lazy" width="400" height="500" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/b04d031bb54e5219d95cfcad1fe5129b-0.jpg&w=480&output=webp&q=78" alt="Lecciones resueltas en la nevera"><figcaption><b>4</b>¡Caso resuelto!<small>Y a la nevera, con orgullo</small></figcaption></figure>
+ </div>
+</div></section>
+
+<style>
 .flip-sec{background:linear-gradient(180deg,var(--paper),#fff)}
 #book{margin:26px auto 0}
 #book .page img{width:100%;height:100%;object-fit:cover}
@@ -356,7 +401,7 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;b
  <h2 class="rv">Todo lo que recibes hoy</h2>
  <div class="obox rv">
   <div class="rib">🎄 -75% SOLO HOY</div>
-  <img loading="lazy" width="380" height="380" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/97b85e8f53e69666da342ce72ca5e979-0.jpg&w=420&output=webp&q=76" alt="Fe con Razones en celular, tablet y hojas impresas">
+  <img loading="lazy" width="380" height="380" src="https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/0b9bdecc55052ab94438d1f056a0dda3-0.jpg&w=560&output=webp&q=78" alt="Fe con Razones en celular, tablet y hojas impresas">
   <ul class="inc">
    <li><span>📚 Fe con Razones — 52 lecciones</span><s>US$ 27</s></li>
    <li><span>🎁 50 Preguntas Difíciles</span><s>US$ 9</s></li>
@@ -476,7 +521,7 @@ document.querySelectorAll('.cta').forEach(a=>a.href=url);
 document.querySelectorAll('.pr').forEach(e=>e.textContent=C.PRECO);
 document.querySelectorAll('.an').forEach(e=>e.textContent=C.ANCORA);
 const W=(id,w)=>'https://wsrv.nl/?url=hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/'+id+'-0.jpg&w='+w+'&output=webp&q=78';
-const G=['61560b22dcf7f485b3d8b16b6984a661','95f52a9efb7c9544b3c3d6365198ecf7','7d6a589b38732522307560cc845e8edb','97b85e8f53e69666da342ce72ca5e979','dbb3beedd81619f6774016b565f324c9','8820197aad6068fe0fbbaceb19c4b66a'];
+const G=['61560b22dcf7f485b3d8b16b6984a661','0b9bdecc55052ab94438d1f056a0dda3','cfb91f45d31d657248ebbb5e0babb834','b3eede0463c0ae0fabfa4d5740bb6f11','7d6a589b38732522307560cc845e8edb','8820197aad6068fe0fbbaceb19c4b66a'];
 const th=document.getElementById('thumbs'),gm=document.getElementById('gmain');let gi=0;
 th.innerHTML=G.map((id,i)=>'<button data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Imagen '+(i+1)+'"><img loading="lazy" width="120" height="120" src="'+W(id,140)+'" alt=""></button>').join('');
 const go=i=>{gi=(i+G.length)%G.length;gm.style.opacity=.3;const im=new Image();im.onload=()=>{gm.src=im.src;gm.style.opacity=1};im.src=W(G[gi],720);th.querySelectorAll('button').forEach((b,k)=>b.className=k===gi?'on':'')};
