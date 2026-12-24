@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fe con Razones — 52 lecciones para pequeños detectives de la fe</title>
+<meta name="description" content="Material digital imprimible: 52 lecciones de 10 minutos para que tu hijo sepa POR QUÉ cree en Dios. Para niños de 6 a 12 años.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script>
+/* ====== CONFIG ====== */
+window.CONFIG = {
+  CHECKOUT_URL: "https://pay.cakto.com.br/COLOCAR-LINK", // trocar pelo link do checkout
+  PRECO: "US$ 6,90",
+  ANCORA: "US$ 27"
+};
+</script>
+<style>
+:root{--navy:#14213d;--navy2:#1f3360;--gold:#c99a2e;--gold2:#e9c46a;--cream:#fbf5e9;--paper:#f3e7cf;--ink:#2b2b2b;--green:#1f9d55;--red:#b3261e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--navy);line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.eyebrow{display:inline-block;font-weight:900;letter-spacing:.12em;font-size:.78rem;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.center{text-align:center}
+h2{font-size:clamp(1.7rem,4.5vw,2.6rem);margin-bottom:14px}
+.lead{font-size:1.12rem;color:#4a4a4a;max-width:720px;margin:0 auto}
+/* top bar */
+.topbar{background:var(--navy);color:#fff;text-align:center;font-weight:800;font-size:.9rem;padding:9px 12px;position:sticky;top:0;z-index:50}
+.topbar b{color:var(--gold2)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#27b463,#1a8a49);color:#fff;font-weight:900;font-size:1.15rem;text-decoration:none;padding:18px 34px;border-radius:14px;box-shadow:0 8px 0 #12663a,0 14px 30px rgba(31,157,85,.35);transition:transform .15s,box-shadow .15s;text-align:center;animation:pulse 2.2s infinite}
+.btn:hover{transform:translateY(2px);box-shadow:0 6px 0 #12663a,0 10px 24px rgba(31,157,85,.35)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.btn small{display:block;font-weight:700;font-size:.8rem;opacity:.9}
+.secure{font-size:.85rem;color:#666;margin-top:12px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+/* hero */
+.hero{background:radial-gradient(ellipse at top,#fff8e8 0%,var(--cream) 60%);padding:40px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:42px;align-items:center}
+.hero h1{font-size:clamp(2rem,5.2vw,3.3rem);margin:8px 0 14px}
+.hero h1 em{font-style:normal;color:var(--gold);position:relative}
+.hero .sub{font-size:1.15rem;color:#444;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:#fff;border:1px solid #ead9b5;border-radius:999px;padding:7px 14px;font-weight:800;font-size:.88rem;color:var(--navy)}
+.checks{list-style:none;margin-bottom:26px}
+.checks li{padding-left:32px;position:relative;margin:8px 0;font-weight:700}
+.checks li:before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;font-size:.8rem;display:grid;place-items:center}
+.gallery{position:relative}
+.gallery .main{border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(20,33,61,.25);aspect-ratio:1/1;background:#eee}
+.gallery .main img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.thumbs img{border-radius:10px;cursor:pointer;aspect-ratio:1/1;object-fit:cover;border:3px solid transparent;transition:.2s}
+.thumbs img.on,.thumbs img:hover{border-color:var(--gold)}
+.badge-dig{position:absolute;top:14px;left:14px;background:var(--navy);color:#fff;font-weight:900;font-size:.8rem;padding:8px 12px;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+/* digital explain */
+.digital{background:var(--navy);color:#fff}
+.digital h2{color:#fff}
+.digital .lead{color:#d9deea}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(233,196,106,.35);border-radius:18px;padding:24px 18px;text-align:center}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--gold2);color:var(--navy);font-weight:900;font-size:1.3rem;display:grid;place-items:center;margin:0 auto 12px}
+.step h3{color:var(--gold2);font-size:1.15rem;margin-bottom:6px}
+.step p{color:#d9deea;font-size:.96rem}
+.note{margin:28px auto 0;max-width:760px;background:rgba(233,196,106,.12);border:1px dashed var(--gold2);border-radius:14px;padding:16px 18px;text-align:center;color:#fff;font-weight:700}
+/* problem */
+.prob-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(20,33,61,.08);border:1px solid #efe3c8}
+.card .ico{font-size:2rem;margin-bottom:8px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.result{margin-top:30px;background:#fff4f2;border-left:5px solid var(--red);padding:18px 20px;border-radius:12px;font-weight:700;max-width:760px;margin-left:auto;margin-right:auto}
+/* method */
+.method{background:var(--paper)}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.m-steps{display:grid;gap:14px;margin-top:20px}
+.m-step{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:16px;padding:16px;border:1px solid #ead9b5}
+.m-step .n{flex:0 0 42px;height:42px;border-radius:50%;background:var(--navy);color:var(--gold2);font-weight:900;display:grid;place-items:center;font-size:1.1rem}
+.m-step h3{font-size:1.1rem}
+.m-img{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(20,33,61,.22)}
+/* flipbook */
+.flip-sec{background:linear-gradient(180deg,var(--cream),#efe2c6)}
+.book-wrap{display:flex;justify-content:center;margin-top:30px}
+#book{margin:0 auto;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+#book .page{background:#f2e6cc}
+#book .page img{width:100%;height:100%;object-fit:cover}
+.flip-ctrl{display:flex;gap:12px;justify-content:center;margin-top:18px;align-items:center}
+.flip-ctrl button{background:var(--navy);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:900;cursor:pointer;font-family:inherit}
+.flip-ctrl span{font-weight:800;color:var(--navy)}
+.hint{color:#6b5a35;font-weight:700;margin-top:8px}
+/* lesson anatomy */
+.anat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:30px}
+.anat div{background:#fff;border-radius:14px;padding:16px 12px;text-align:center;border:1px solid #efe3c8;font-weight:700}
+.anat b{display:block;font-family:Fraunces,serif;color:var(--navy);font-size:1.05rem;margin:6px 0 4px}
+.anat .e{font-size:1.8rem}
+/* topics */
+.units{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.unit{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #efe3c8;box-shadow:0 10px 24px rgba(20,33,61,.07)}
+.unit .h{background:var(--navy);color:#fff;padding:14px 16px}
+.unit .h small{color:var(--gold2);font-weight:900;letter-spacing:.1em}
+.unit .h h3{color:#fff;font-size:1.15rem}
+.unit ul{list-style:none;padding:14px 16px}
+.unit li{font-size:.92rem;padding:5px 0;border-bottom:1px dashed #eadfc6}
+.unit li:last-child{border:0}
+/* family photo band */
+.band{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.band img{border-radius:20px;box-shadow:0 24px 50px rgba(20,33,61,.22)}
+/* compare */
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:30px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,33,61,.08)}
+.cmp th,.cmp td{padding:14px 12px;text-align:center;border-bottom:1px solid #f0e6cf;font-size:.95rem}
+.cmp th{background:var(--navy);color:#fff;font-weight:900}
+.cmp th.us{background:var(--gold);color:var(--navy)}
+.cmp td:first-child{text-align:left;font-weight:700}
+.cmp .y{color:var(--green);font-weight:900;font-size:1.2rem}
+.cmp .n{color:#c0392b;font-weight:900;font-size:1.1rem}
+.cmp .s{color:#a07a20;font-size:.85rem;font-weight:700}
+/* bonus */
+.bonus{background:var(--navy);color:#fff}
+.bonus h2{color:#fff}
+.b-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.b-card{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;position:relative}
+.b-card .tag{position:absolute;top:10px;left:10px;background:var(--gold2);color:var(--navy);font-weight:900;font-size:.75rem;padding:6px 10px;border-radius:8px}
+.b-card .tx{padding:16px}
+.b-card h3{font-size:1.1rem;margin-bottom:6px}
+.b-card p{font-size:.92rem;color:#555}
+.b-card .v{margin-top:10px;font-weight:900}
+.b-card .v s{color:#999;margin-right:6px}
+.b-card .v span{color:var(--green)}
+/* offer */
+.offer{background:radial-gradient(ellipse at center,#fff8e8,var(--cream))}
+.offer-box{max-width:640px;margin:30px auto 0;background:#fff;border:3px solid var(--gold);border-radius:24px;padding:30px 26px;text-align:center;box-shadow:0 30px 60px rgba(20,33,61,.18);position:relative}
+.offer-box .rib{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:900;padding:7px 18px;border-radius:999px;font-size:.85rem;white-space:nowrap}
+.offer-box img{border-radius:14px;margin:6px auto 18px;max-width:420px;width:100%}
+.inc{list-style:none;text-align:left;margin:0 auto 18px;max-width:460px}
+.inc li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed #eadfc6;font-weight:700}
+.inc li s{color:#999;font-weight:600}
+.total{font-weight:800;color:#666}
+.total s{color:#999}
+.price{font-family:Fraunces,serif;font-size:3.6rem;color:var(--navy);line-height:1;margin:6px 0}
+.price small{font-size:1.1rem;font-family:Nunito}
+.pay{font-size:.9rem;color:#555;margin-bottom:18px}
+/* guarantee */
+.guar{display:flex;gap:26px;align-items:center;max-width:820px;margin:0 auto;background:#fff;border-radius:22px;padding:28px;border:1px solid #efe3c8}
+.seal{flex:0 0 140px;height:140px;border-radius:50%;background:radial-gradient(circle,#e9c46a,#c99a2e);display:grid;place-items:center;text-align:center;color:var(--navy);font-weight:900;box-shadow:0 0 0 8px #fff,0 0 0 10px var(--gold);font-family:Fraunces,serif;line-height:1.05}
+.seal b{font-size:2.6rem;display:block}
+/* for who */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.who .card ul{list-style:none}
+.who li{padding:7px 0 7px 28px;position:relative}
+.who .yes li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.who .no li:before{content:"✕";position:absolute;left:0;color:#c0392b;font-weight:900}
+/* faq */
+.faq{max-width:780px;margin:30px auto 0}
+.faq details{background:#fff;border-radius:14px;margin-bottom:10px;border:1px solid #efe3c8;overflow:hidden}
+.faq summary{cursor:pointer;padding:18px 20px;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary:after{content:"+";font-size:1.4rem;color:var(--gold);transition:.2s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{padding:0 20px 18px;color:#555}
+footer{background:var(--navy);color:#b9c1d6;text-align:center;padding:30px 20px;font-size:.85rem}
+/* sticky mobile cta */
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;box-shadow:0 -8px 24px rgba(0,0,0,.12);padding:10px 14px;display:none;z-index:60;align-items:center;gap:12px}
+.sticky .p{font-weight:900;color:var(--navy);line-height:1.1}
+.sticky .p s{color:#999;font-weight:700;font-size:.8rem;display:block}
+.sticky .btn{flex:1;padding:14px 10px;font-size:1rem;animation:none}
+/* reveal anim */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:860px){
+ .hero-grid,.m-grid,.band,.who{grid-template-columns:1fr}
+ .steps,.prob-grid,.units,.b-grid{grid-template-columns:1fr 1fr}
+ .anat{grid-template-columns:1fr 1fr}
+ .gallery{order:-1}
+ .guar{flex-direction:column;text-align:center}
+ .sticky{display:flex}
+ body{padding-bottom:78px}
+ section{padding:48px 0}
+}
+@media(max-width:520px){
+ .steps,.prob-grid,.units,.b-grid{grid-template-columns:1fr}
+ .cmp th,.cmp td{padding:10px 6px;font-size:.82rem}
+ .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">🎄 Oferta de Navidad: <b>-75% hoy</b> · Material digital · Lo recibes al instante en tu correo</div>
+
+<!-- HERO -->
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div class="rv">
+   <span class="eyebrow">Para niños de 6 a 12 años</span>
+   <h1>Tu hijo no solo sabrá <em>qué</em> cree… sabrá <em>por qué</em> cree.</h1>
+   <p class="sub">52 lecciones de 10 minutos, estilo detective, con las preguntas difíciles que los niños realmente hacen: <b>¿Dios existe? ¿La Biblia es verdad? ¿Por qué hay sufrimiento?</b></p>
+   <div class="chips"><span class="chip">📚 52 lecciones</span><span class="chip">⏱️ 10 min por semana</span><span class="chip">🖨️ Imprime en casa</span><span class="chip">✝️ Para toda familia cristiana</span></div>
+   <ul class="checks">
+    <li>Respuestas reales, en palabras que un niño entiende</li>
+    <li>Tu hijo investiga, no memoriza: pregunta → 3 pistas → su respuesta</li>
+    <li>Cero preparación para ti: abres la página y listo</li>
+    <li>+ 4 bonos de regalo hoy</li>
+   </ul>
+   <a class="btn cta" href="#oferta">QUIERO FE CON RAZONES <small>Acceso inmediato por solo <span class="pr"></span></small></a>
+   <div class="secure"><span>🔒 Pago 100% seguro</span><span>⚡ Acceso inmediato</span><span>🛡️ Garantía de 7 días</span></div>
+  </div>
+  <div class="gallery rv">
+   <div class="badge-dig">📩 Material digital imprimible</div>
+   <div class="main"><img id="gmain" src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/b4e1dc3976cac411a574b57484aac27d-0.jpg" alt="Fe con Razones impreso en casa"></div>
+   <div class="thumbs" id="thumbs"></div>
+  </div>
+ </div>
+</header>
+
+<!-- DIGITAL EXPLAIN -->
+<section class="digital">
+ <div class="wrap center">
+  <span class="eyebrow">Así de fácil</span>
+  <h2 class="rv">Es un material digital: lo recibes hoy y lo usas para siempre</h2>
+  <p class="lead rv">No esperas envíos ni pagas aduana. Recibes el acceso en tu correo apenas confirmas tu compra.</p>
+  <div class="steps">
+   <div class="step rv"><div class="n">1</div><h3>Compras</h3><p>Pago seguro con tarjeta o el medio de tu país.</p></div>
+   <div class="step rv"><div class="n">2</div><h3>Recibes</h3><p>Llega a tu correo en minutos, con el acceso a todo el material.</p></div>
+   <div class="step rv"><div class="n">3</div><h3>Imprimes</h3><p>En casa o en cualquier papelería, en hoja A4 o carta.</p></div>
+   <div class="step rv"><div class="n">4</div><h3>Investigan</h3><p>10 minutos por semana, juntos, con tu hijo.</p></div>
+  </div>
+  <div class="note rv">📌 Importante: no se envía un libro físico. Es un material digital para imprimir las veces que quieras — para cada hijo, para los primos, para el grupo de la iglesia.</div>
+ </div>
+</section>
+
+<!-- PROBLEM -->
+<section>
+ <div class="wrap center">
+  <span class="eyebrow">El problema</span>
+  <h2 class="rv">¿Por qué tantos niños crecen en la fe… y la dejan al primer cuestionamiento?</h2>
+  <p class="lead rv">La catequesis y la escuela dominical enseñan las historias. Pero casi nunca enseñan <b>por qué son verdad</b>.</p>
+  <div class="prob-grid">
+   <div class="card rv"><div class="ico">📖</div><h3>Enseña QUÉ, no POR QUÉ</h3><p>El niño aprende “Dios creó el mundo”, pero no sabe qué responder cuando un compañero dice “eso no se puede probar”.</p></div>
+   <div class="card rv"><div class="ico">🧩</div><h3>Historias sin pistas</h3><p>Memoriza relatos bíblicos, pero nadie le muestra las evidencias. Termina viéndolos como cuentos bonitos.</p></div>
+   <div class="card rv"><div class="ico">🔁</div><h3>Respuestas en círculo</h3><p>“¿Cómo sabemos que la Biblia es verdad?” — “Porque lo dice la Biblia”. Esa respuesta no resiste la primera pregunta difícil.</p></div>
+  </div>
+  <div class="result rv">El resultado: niños que repiten versículos, pero no pueden explicar por qué creen en uno solo de ellos. Y las preguntas difíciles van a llegar — en la escuela, en internet, con amigos.</div>
+ </div>
+</section>
+
+<!-- METHOD -->
+<section class="method">
+ <div class="wrap m-grid">
+  <div class="rv">
+   <span class="eyebrow">El método detective</span>
+   <h2>Tu hijo descubre la verdad por sí mismo — y eso no se olvida</h2>
+   <p>Cuando un niño encuentra la respuesta investigando, la entiende y la recuerda. Cada lección sigue los mismos 3 pasos:</p>
+   <div class="m-steps">
+    <div class="m-step"><div class="n">1</div><div><h3>Asombro</h3><p>Una gran pregunta que los niños hacen de verdad: “¿Quién hizo a Dios?”</p></div></div>
+    <div class="m-step"><div class="n">2</div><div><h3>Descubre</h3><p>3 pistas claras, con ejemplos de su mundo, más un versículo para guardar.</p></div></div>
+    <div class="m-step"><div class="n">3</div><div><h3>Conecta</h3><p>Una misión práctica y su propia respuesta escrita: así aprende a explicar su fe.</p></div></div>
+   </div>
+  </div>
+  <div class="m-img rv float"><img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/8820197aad6068fe0fbbaceb19c4b66a-0.jpg" alt="Lección 1 de Fe con Razones"></div>
+ </div>
+</section>
+
+<!-- FLIPBOOK -->
+<section class="flip-sec">
+ <div class="wrap center">
+  <span class="eyebrow">Mira por dentro</span>
+  <h2 class="rv">Hojea el material como si lo tuvieras en tus manos</h2>
+  <p class="lead rv">Ilustraciones a todo color, letra grande y espacio para escribir. Así son las páginas que vas a imprimir.</p>
+  <div class="book-wrap"><div id="book"></div></div>
+  <div class="flip-ctrl"><button id="prev">‹ Anterior</button><span id="pg">1</span><button id="next">Siguiente ›</button></div>
+  <p class="hint">👆 Toca o arrastra la esquina de la página para pasarla</p>
+ </div>
+</section>
+
+<!-- ANATOMY -->
+<section>
+ <div class="wrap center">
+  <span class="eyebrow">Cada lección incluye</span>
+  <h2 class="rv">Todo en una sola página, listo para usar</h2>
+  <div class="anat">
+   <div class="rv"><span class="e">🔍</span><b>La pregunta del detective</b>El caso que vamos a resolver</div>
+   <div class="rv"><span class="e">🧩</span><b>3 pistas</b>Evidencias explicadas para niños</div>
+   <div class="rv"><span class="e">📜</span><b>Versículo clave</b>La Biblia confirma la respuesta</div>
+   <div class="rv"><span class="e">✏️</span><b>Tu misión</b>Dibujar, unir, escribir, colorear</div>
+   <div class="rv"><span class="e">🏅</span><b>Caso resuelto</b>Su respuesta + una oración corta</div>
+  </div>
+ </div>
+</section>
+
+<!-- UNITS -->
+<section style="background:var(--paper)">
+ <div class="wrap center">
+  <span class="eyebrow">52 casos en 4 unidades</span>
+  <h2 class="rv">Las preguntas que tu hijo hará (o ya está haciendo)</h2>
+  <div class="units">
+   <div class="unit rv"><div class="h"><small>UNIDAD 1</small><h3>¿Dios existe?</h3></div><ul><li>¿Cómo sabemos que Dios existe?</li><li>¿Quién hizo a Dios?</li><li>¿Por qué no puedo ver a Dios?</li><li>¿Dios y la ciencia son enemigos?</li><li>¿Dios me escucha cuando oro?</li><li>+ 8 casos más</li></ul></div>
+   <div class="unit rv"><div class="h"><small>UNIDAD 2</small><h3>¿La Biblia es verdad?</h3></div><ul><li>¿Quién escribió la Biblia?</li><li>¿Cómo llegó hasta nosotros?</li><li>¿Qué dice la arqueología?</li><li>¿Y los milagros?</li><li>¿La Biblia se contradice?</li><li>+ 8 casos más</li></ul></div>
+   <div class="unit rv"><div class="h"><small>UNIDAD 3</small><h3>¿Quién es Jesús?</h3></div><ul><li>¿Jesús existió de verdad?</li><li>¿Quién decía ser?</li><li>¿Por qué murió en la cruz?</li><li>¿Resucitó de verdad?</li><li>¿Qué piensa Jesús de los niños?</li><li>+ 8 casos más</li></ul></div>
+   <div class="unit rv"><div class="h"><small>UNIDAD 4</small><h3>Mi fe en la vida real</h3></div><ul><li>¿Por qué Dios permite el dolor?</li><li>¿Qué pasa cuando morimos?</li><li>¿Cómo es el cielo?</li><li>Mi amigo no cree, ¿qué hago?</li><li>¿Cómo comparto mi fe con respeto?</li><li>+ 8 casos más</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAMILY BAND -->
+<section>
+ <div class="wrap band">
+  <img class="rv" src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/f8f78ae15cd9a5c712aa484a68c68860-0.jpg" alt="Abuela y nieto haciendo una lección">
+  <div class="rv">
+   <span class="eyebrow">Por qué los padres lo eligen</span>
+   <h2>10 minutos por semana que fortalecen su fe… y su relación contigo</h2>
+   <ul class="checks">
+    <li><b>Respuestas reales</b> a preguntas reales: existencia de Dios, la Biblia, la ciencia, el sufrimiento.</li>
+    <li><b>Investigan juntos</b>: abre conversaciones que muchas familias nunca llegan a tener.</li>
+    <li><b>Preparado antes</b> del compañero escéptico, del profesor, de lo que ve en internet.</li>
+    <li><b>Sin preparación</b>: no necesitas ser teólogo. Todo está explicado en la página.</li>
+    <li><b>Para católicos y evangélicos</b>: solo la Biblia y las evidencias, sin temas que dividen.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<!-- COMPARE -->
+<section style="background:var(--paper)">
+ <div class="wrap center">
+  <span class="eyebrow">La diferencia</span>
+  <h2 class="rv">No es otro libro de historias bíblicas</h2>
+  <p class="lead rv">La catequesis y los libros de historias enseñan el relato. Fe con Razones enseña por qué es verdad.</p>
+  <div style="overflow-x:auto" class="rv">
+  <table class="cmp">
+   <tr><th></th><th class="us">Fe con Razones</th><th>Catequesis / Esc. dominical</th><th>Libros de historias</th></tr>
+   <tr><td>Explica por qué la fe es verdad</td><td class="y">✓</td><td class="s">A veces</td><td class="n">✕</td></tr>
+   <tr><td>Responde las preguntas difíciles</td><td class="y">✓</td><td class="s">A veces</td><td class="n">✕</td></tr>
+   <tr><td>El niño practica su respuesta</td><td class="y">✓</td><td class="n">✕</td><td class="n">✕</td></tr>
+   <tr><td>Lecciones estilo detective</td><td class="y">✓</td><td class="n">✕</td><td class="n">✕</td></tr>
+   <tr><td>Hábito de 10 min en casa</td><td class="y">✓</td><td class="n">✕</td><td class="s">A veces</td></tr>
+   <tr><td>Imprimes para todos tus hijos</td><td class="y">✓</td><td class="n">✕</td><td class="n">✕</td></tr>
+  </table>
+  </div>
+  <p style="margin-top:12px;color:#6b5a35;font-weight:700">Complementa la catequesis y la escuela dominical, no la reemplaza.</p>
+ </div>
+</section>
+
+<!-- BONUS -->
+<section class="bonus">
+ <div class="wrap center">
+  <span class="eyebrow">Solo hoy</span>
+  <h2 class="rv">Llévate también 4 bonos de regalo</h2>
+  <div class="b-grid">
+   <div class="b-card rv"><span class="tag">BONO 1</span><img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/39c4a7ff87803819916e7772aeec7bf0-0.jpg" alt="50 Preguntas Difíciles"><div class="tx"><h3>50 Preguntas Difíciles</h3><p>Cartas para recortar y conversar en la mesa o antes de dormir.</p><div class="v"><s>US$ 9</s><span>GRATIS</span></div></div></div>
+   <div class="b-card rv"><span class="tag">BONO 2</span><img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/f038820cf29a44ac72d522a3d04c4835-0.jpg" alt="Devocional en Familia"><div class="tx"><h3>Devocional en Familia</h3><p>30 días de lecturas cortas y preguntas para crecer juntos en la fe.</p><div class="v"><s>US$ 9</s><span>GRATIS</span></div></div></div>
+   <div class="b-card rv"><span class="tag">BONO 3</span><img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/6d506603cc4578ff38a4dcefdf5e2caf-0.jpg" alt="Diario del Pequeño Detective"><div class="tx"><h3>Diario del Pequeño Detective</h3><p>Su propio diario para anotar pistas, preguntas y oraciones.</p><div class="v"><s>US$ 7</s><span>GRATIS</span></div></div></div>
+   <div class="b-card rv"><span class="tag">BONO 4</span><img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/a402a556530bab9f3a557d3362ac183e-0.jpg" alt="Guía para Padres y Certificados"><div class="tx"><h3>Guía para Padres + Certificados</h3><p>Respuestas rápidas para cada pregunta y certificados para celebrar cada unidad.</p><div class="v"><s>US$ 9</s><span>GRATIS</span></div></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer" id="oferta">
+ <div class="wrap center">
+  <span class="eyebrow">Oferta de Navidad</span>
+  <h2 class="rv">Todo lo que recibes hoy</h2>
+  <div class="offer-box rv">
+   <div class="rib">🎄 -75% SOLO HOY</div>
+   <img src="https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/97b85e8f53e69666da342ce72ca5e979-0.jpg" alt="Fe con Razones en celular, tablet e impreso">
+   <ul class="inc">
+    <li><span>📚 Fe con Razones — 52 lecciones</span><s>US$ 27</s></li>
+    <li><span>🎁 Bono 1: 50 Preguntas Difíciles</span><s>US$ 9</s></li>
+    <li><span>🎁 Bono 2: Devocional en Familia</span><s>US$ 9</s></li>
+    <li><span>🎁 Bono 3: Diario del Pequeño Detective</span><s>US$ 7</s></li>
+    <li><span>🎁 Bono 4: Guía para Padres + Certificados</span><s>US$ 9</s></li>
+   </ul>
+   <p class="total">Valor total: <s>US$ 61</s></p>
+   <p style="font-weight:800;margin-top:8px">Hoy, todo por solo:</p>
+   <div class="price"><span class="pr"></span></div>
+   <p class="pay">Pago único · Sin mensualidades · Acceso inmediato</p>
+   <a class="btn cta" href="#">SÍ, QUIERO MI ACCESO AHORA</a>
+   <div class="secure"><span>🔒 Compra segura</span><span>💳 Tarjeta y medios locales</span><span>📩 Llega a tu correo</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- GUARANTEE -->
+<section style="padding-top:20px">
+ <div class="wrap">
+  <div class="guar rv">
+   <div class="seal"><div><b>7</b>DÍAS DE<br>GARANTÍA</div></div>
+   <div>
+    <h2 style="font-size:1.7rem">Pruébalo sin riesgo</h2>
+    <p>Imprime las primeras lecciones y hazlas con tu hijo. Si en 7 días sientes que no es para tu familia, pides el reembolso y te devolvemos el 100% de tu dinero. Sin preguntas.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- WHO -->
+<section>
+ <div class="wrap center">
+  <h2 class="rv">¿Es para tu familia?</h2>
+  <div class="who">
+   <div class="card yes rv" style="text-align:left"><h3 style="margin-bottom:10px">✅ Es para ti si…</h3><ul><li>Tienes hijos, nietos o alumnos de 6 a 12 años</li><li>Quieres que sepan explicar por qué creen</li><li>Buscas algo práctico, sin pantallas, de 10 minutos</li><li>Eres catequista, maestra de escuela dominical o educas en casa</li></ul></div>
+   <div class="card no rv" style="text-align:left"><h3 style="margin-bottom:10px">❌ No es para ti si…</h3><ul><li>Esperas recibir un libro físico por correo</li><li>No tienes forma de imprimir ni de ver el material en pantalla</li><li>Buscas un curso para adultos</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--paper)">
+ <div class="wrap center">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2 class="rv">¿Tienes dudas?</h2>
+  <div class="faq" style="text-align:left">
+   <details><summary>¿Recibo un libro físico?</summary><p>No. Es un material digital. Recibes el acceso en tu correo apenas se confirma el pago, y lo imprimes en casa o en una papelería las veces que quieras.</p></details>
+   <details><summary>¿Cómo y cuándo lo recibo?</summary><p>De inmediato. Después de pagar, llega a tu correo un mensaje con tu acceso. Revisa también la carpeta de spam o promociones.</p></details>
+   <details><summary>¿Puedo usarlo con varios hijos?</summary><p>¡Sí! Imprime una copia para cada hijo. También sirve para grupos de catequesis, escuela dominical y educación en casa.</p></details>
+   <details><summary>¿Sirve para católicos y evangélicos?</summary><p>Sí. Usamos solo la Biblia y evidencias, sin entrar en temas que dividen a las iglesias.</p></details>
+   <details><summary>¿Es solo otro libro de historias bíblicas?</summary><p>No. Cada lección enseña a pensar: una pregunta real, 3 pistas y la respuesta del propio niño. Enseña por qué creemos, no solo qué creemos.</p></details>
+   <details><summary>¿Necesito saber de teología para enseñarlo?</summary><p>No. Todo está explicado en la página con palabras sencillas. Y la Guía para Padres (bono) trae respuestas rápidas para cada pregunta.</p></details>
+   <details><summary>¿Para qué edad es?</summary><p>Para niños de 6 a 12 años. Los más pequeños lo hacen con ayuda de un adulto; los más grandes, solos.</p></details>
+   <details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días de garantía. Si no es para tu familia, te devolvemos el 100% de tu dinero.</p></details>
+  </div>
+ </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="center">
+ <div class="wrap">
+  <h2 class="rv">Dale razones antes de que el mundo le dé dudas</h2>
+  <p class="lead rv" style="margin-bottom:24px">52 lecciones + 4 bonos por un pago único de <b class="pr"></b>. Empieza hoy mismo.</p>
+  <a class="btn cta" href="#">QUIERO FE CON RAZONES</a>
+  <div class="secure"><span>🔒 Pago seguro</span><span>⚡ Acceso inmediato</span><span>🛡️ 7 días de garantía</span></div>
+ </div>
+</section>
+
+<footer>Fe con Razones © 2026 · Material digital imprimible · Este sitio no forma parte de Facebook ni de Meta Platforms, Inc.</footer>
+
+<div class="sticky"><div class="p"><s class="an"></s><span class="pr"></span></div><a class="btn cta" href="#">QUIERO MI ACCESO</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script>
+(function(){
+ var C=window.CONFIG;
+ // checkout com UTMs
+ var url=C.CHECKOUT_URL; var q=location.search.replace(/^\?/,'');
+ if(q) url+=(url.indexOf('?')>-1?'&':'?')+q;
+ document.querySelectorAll('.cta').forEach(function(a){ if(a.getAttribute('href')!=='#oferta') a.href=url; });
+ document.querySelectorAll('.pr').forEach(function(e){e.textContent=C.PRECO});
+ document.querySelectorAll('.an').forEach(function(e){e.textContent=C.ANCORA});
+ // galeria
+ var B='https://hcwzvqjalkkqyrrnessw.supabase.co/storage/v1/object/public/criativos/2026-12-24/';
+ var G=['b4e1dc3976cac411a574b57484aac27d','95f52a9efb7c9544b3c3d6365198ecf7','f8f78ae15cd9a5c712aa484a68c68860','97b85e8f53e69666da342ce72ca5e979','dbb3beedd81619f6774016b565f324c9'];
+ var th=document.getElementById('thumbs'),gm=document.getElementById('gmain');
+ G.forEach(function(id,i){var im=new Image();im.src=B+id+'-0.jpg';im.loading='lazy';if(!i)im.className='on';im.onclick=function(){gm.style.opacity=0;setTimeout(function(){gm.src=im.src;gm.style.opacity=1},200);th.querySelectorAll('img').forEach(function(x){x.className=''});im.className='on'};th.appendChild(im)});
+ // reveal
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+ // flipbook
+ var P=['dbb3beedd81619f6774016b565f324c9','8820197aad6068fe0fbbaceb19c4b66a','337f3c13094f93afa85dfce1f877780c','870dca9dffe0efa04dffdf860e31fe56','939324b29108a7dabe9944e2092b6997','bb1376f6170759ccc677ed0bc2d0c2be','8681912408d5c283294a79f34e5e8337','d1db504803a601fd9b5c7b3d9fb22379','373b5949248ef61260527d699b2dc90d','6927d5c6ff9c0c6cfa0a817af07ebc88'];
+ var book=document.getElementById('book');
+ P.forEach(function(id){var d=document.createElement('div');d.className='page';d.innerHTML='<img src="'+B+id+'-0.jpg" alt="Página de Fe con Razones" loading="lazy">';book.appendChild(d)});
+ function init(){
+  if(!window.St){return}
+  var mob=window.innerWidth<760;
+  var pf=new St.PageFlip(book,{width:mob?Math.min(window.innerWidth-40,360):400,height:mob?Math.round(Math.min(window.innerWidth-40,360)*1.5):600,size:'fixed',showCover:true,usePortrait:true,mobileScrollSupport:true,maxShadowOpacity:.5,flippingTime:900});
+  pf.loadFromHTML(book.querySelectorAll('.page'));
+  var pg=document.getElementById('pg');
+  function upd(){pg.textContent=(pf.getCurrentPageIndex()+1)+' / '+pf.getPageCount()}
+  pf.on('flip',upd);upd();
+  document.getElementById('prev').onclick=function(){pf.flipPrev()};
+  document.getElementById('next').onclick=function(){pf.flipNext()};
+ }
+ if(document.readyState==='complete')init();else window.addEventListener('load',init);
+})();
+</script>
+</body>
+</html>
